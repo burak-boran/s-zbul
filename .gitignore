@@ -1,0 +1,29 @@
+# Derlenmiş Python dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Paketleme ve dağıtım klasörleri (PyInstaller vb. için)
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Sanal ortamlar (Virtual Environments)
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# İşletim sistemi kalıntıları
+.DS_Store
+Thumbs.db
+
+# Editör / IDE klasörleri (VS Code, PyCharm vb.)
+.vscode/
+.idea/
+*.swp
+*.swo
